@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+header {
+  background: linear-gradient(90deg, #6b4eff, #a968ff);
+  padding: 40px 20px; 
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+.boton {
+  background: #ffffff;
+  color: #6b4eff;
+  padding: 12px 30px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.que-es {
+    padding-bottom: 10px;
+}
+
+.items {
+  margin-bottom: 40px;
+}
+
+.items h2 {
+  color: #a968ff;
+  margin-bottom: 10px;
+}
+
+.imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.imagenes img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.pie-pagina {
+  background: #1a1a1a;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.tips {
+  background: #1f1f1f;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.tips ul {
+  padding-left: 20px;
+}
+
+.tips li {
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
